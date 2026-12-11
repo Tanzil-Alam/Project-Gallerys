@@ -21,7 +21,8 @@ I created this project to shoiwcase my projects. This is made in HTMl, Css. This
 16. Its so easy to debug
 17. Its so easy to document
 18. Its so easy to support
-19. Its so easy to earn
+19. Its so easy to learn
+20. It shows my projects
 # Ai Use
 There is no AI use, 0%.
 
