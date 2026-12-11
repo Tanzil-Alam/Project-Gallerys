@@ -1,5 +1,5 @@
 # Project-Gallery
-I created this project to shoiwcase my projects. This is made in HTMl, Css. This is so simple. I created it to practice html, css. I have also added his image and some other image for good looking. and this is so colorfull. I added Images of my project. Currently 6 images.
+I created this project to showcase my projects. This is made in HTMl, Css. This is so simple. I created it to practice html, css. I have also added his image and some other image for good looking. and this is so colorfull. I added Images of my project. Currently 6 images.
 
 
 # Features
