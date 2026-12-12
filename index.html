@@ -4,68 +4,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project-Gallery</title>
+    <title>Project Gallery</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div class="Heading">
-        <div style="text-align: center;">
+    <div class="gallery">
+        <header class="gallery-header">
             <h1>Hi! Here is my projects..</h1>
-        </div>
-        <div class="Project-Boxes">
-            <div
-                style="display: grid; grid-template-columns: repeat(2, 400px); gap: 50px; justify-content: center; margin-top: 40px;">
+            <p class="gallery-sub">A collection of things I've built. Click any card to view the source on GitHub.</p>
+        </header>
 
-                <div class="1st-box">
-                    <div style="height: 300px; width: 400px; background-color: blueviolet; overflow: hidden;">
-                        <img src="image1.jpg" alt="1st project"
-                            style="width: 100%; height: 100%; object-fit: cover; display: block;">
-                    </div>
-                    <H1>2.4Ghz Jammer</H1>
+        <div class="project-grid">
+            <a class="project-card" href="https://github.com/Tanzil-Alam/2.4Ghz-Noise-Generator" target="_blank"
+                rel="noopener">
+                <div class="project-thumb">
+                    <img src="image1.jpg" alt="2.4Ghz Jammer">
+                    <span class="project-tag">Hardware</span>
                 </div>
-
-                <div class="2nd-box">
-                    <div style="height: 300px; width: 400px; background-color: blueviolet; overflow: hidden;">
-                        <img src="image2.jpg" alt="2nd project"
-                            style="width: 100%; height: 100%; object-fit: cover; display: block;">
-                    </div>
-                    <h1>Wifi Analyzer</h1>
+                <div class="project-body">
+                    <h2>2.4Ghz Jammer</h2>
+                    <span class="project-link">View on GitHub &rarr;</span>
                 </div>
+            </a>
 
-                <div class="3rd-box">
-                    <div style="height: 300px; width: 400px; background-color: blueviolet; overflow: hidden;">
-                        <img src="image3.jpg" alt="3rd project"
-                            style="width: 100%; height: 100%; object-fit: cover; display: block;">
-                    </div>
-                    <h1>OS in website</h1>
+            <a class="project-card" href="https://github.com/Tanzil-Alam/Wifi-analyzer-in-python" target="_blank"
+                rel="noopener">
+                <div class="project-thumb">
+                    <img src="image2.jpg" alt="Wifi Analyzer">
+                    <span class="project-tag">Networking</span>
                 </div>
-
-                <div class="4th-box">
-                    <div style="height: 300px; width: 400px; background-color: blueviolet; overflow: hidden;">
-                        <img src="image4.jpg" alt="4th project"
-                            style="width: 100%; height: 100%; object-fit: cover; display: block;">
-                    </div>
-                    <h1>Song Finder</h1>
+                <div class="project-body">
+                    <h2>Wifi Analyzer</h2>
+                    <span class="project-link">View on GitHub &rarr;</span>
                 </div>
+            </a>
 
-                <div class="5th-box">
-                    <div style="height: 300px; width: 400px; background-color: blueviolet; overflow: hidden;">
-                        <img src="image5.jpg" alt="5th project"
-                            style="width: 100%; height: 100%; object-fit: cover; display: block;">
-                    </div>
-                    <H1>Bitmap Generator</H1>
+            <a class="project-card" href="https://github.com/Tanzil-Alam/Siyam-OS" target="_blank" rel="noopener">
+                <div class="project-thumb">
+                    <img src="image3.jpg" alt="OS in website">
+                    <span class="project-tag">Web</span>
                 </div>
-
-                <div class="6th-box">
-                    <div style="height: 300px; width: 400px; background-color: blueviolet; overflow: hidden;">
-                        <img src="image6.jpg" alt="6th project"
-                            style="width: 100%; height: 100%; object-fit: cover; display: block;">
-                    </div>
-                    <h1>PyMaster Game</h1>
+                <div class="project-body">
+                    <h2>OS in website</h2>
+                    <span class="project-link">View on GitHub &rarr;</span>
                 </div>
+            </a>
 
-            </div>
+            <a class="project-card" href="https://github.com/Tanzil-Alam/Find-a-song" target="_blank" rel="noopener">
+                <div class="project-thumb">
+                    <img src="image4.jpg" alt="Song Finder">
+                    <span class="project-tag">Python</span>
+                </div>
+                <div class="project-body">
+                    <h2>Song Finder</h2>
+                    <span class="project-link">View on GitHub &rarr;</span>
+                </div>
+            </a>
+
+            <a class="project-card" href="https://github.com/Tanzil-Alam/Bitmap-Generator" target="_blank"
+                rel="noopener">
+                <div class="project-thumb">
+                    <img src="image5.jpg" alt="Bitmap Generator">
+                    <span class="project-tag">Tool</span>
+                </div>
+                <div class="project-body">
+                    <h2>Bitmap Generator</h2>
+                    <span class="project-link">View on GitHub &rarr;</span>
+                </div>
+            </a>
+
+            <a class="project-card" href="https://github.com/Tanzil-Alam/PyMaster" target="_blank" rel="noopener">
+                <div class="project-thumb">
+                    <img src="image6.jpg" alt="PyMaster Game">
+                    <span class="project-tag">Game</span>
+                </div>
+                <div class="project-body">
+                    <h2>PyMaster Game</h2>
+                    <span class="project-link">View on GitHub &rarr;</span>
+                </div>
+            </a>
         </div>
     </div>
 </body>
